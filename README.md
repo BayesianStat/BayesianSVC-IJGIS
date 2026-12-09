@@ -17,7 +17,7 @@ Step 6. run SECTION 9: outputs
 ---- generate Figure 7: Absolute difference between MGWNBR and SVC-NBR posterior mean beta_2 estimates     
 ---- generate Figure 5: Spatial distribution of crime counts     
 ---- generate Figure 9: Boundary-distance profiles of absolute coefficient discrepancies     
----- generate Figure 8: Relationship between absolute intercept discrepancy j∆β2(s)j and distance     
+---- generate Figure 8: Relationship between absolute intercept discrepancy |∆β2(s)| and distance     
      
      
 2. For simulation study:     
@@ -36,15 +36,15 @@ Step 3. run Section 3: collect simulation results and generate plots
 ---- generate Figure 1: True coefficient surfaces under different simulation settings     
 ---- generate Figure 2: Global coefficient recovery measured by the RMSE ratio     
 ---- generate Figure 3: Information-criterion comparison between MGWNBR, SVC-NBR and BAR-NBR     
----- generate Figure 4: Boundary-distance RMSE ratio under hard-discontinuity scenarios     
----- generate Figure A1-A2: Realised background SD and SNR across 200 independent draws
----- generate Figure B1: Transition-width sensitivity
----- generate Figure B2: Overdispersion sensitivity
----- generate Table C1: LCPO for different cases
----- generate Table D1: Computation time for each model
----- generate Table E1: 95% CI for parameter estimates
----- generate Table E2: Bandwidth estimates for each model
----- generate Table E1: 95% CI for parameter estimates
-Step 4. run Section 4: prior sensitivity analysis and collect results
----- generate Table B1: Prior sensitivity results
+---- generate Figure 4: Boundary-distance RMSE ratio under hard-discontinuity scenarios         
+---- generate Figure A1-A2: Realised background SD and SNR across 200 independent draws    
+---- generate Figure B1: Transition-width sensitivity    
+---- generate Figure B2: Overdispersion sensitivity        
+---- generate Table C1: LCPO for different cases    
+---- generate Table D1: Computation time for each model    
+---- generate Table E1: 95% CI for parameter estimates    
+---- generate Table E2: Bandwidth estimates for each model    
+---- generate Table E1: 95% CI for parameter estimates    
+Step 4. run Section 4: prior sensitivity analysis and collect results    
+---- generate Table B1: Prior sensitivity results    
 
