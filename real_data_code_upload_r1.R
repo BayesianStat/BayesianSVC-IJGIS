@@ -214,11 +214,7 @@ inla.rgeneric.mgwnbr.harddgp <- function(cmd= c("graph","Q","mu","initial","log.
     b_vec <- (1.0 - al) * bw_lo + al * bw_hi
     b_vec <- pmax(b_vec, 1e-4)
     
-    K_USE <- min(
-      K_PRE_G,
-      max(ceiling(p$k) + 5L, 8L),
-      floor(n_g *0.15)
-    )
+    K_USE <- min(K_PRE_G, max(ceiling(p$k) + 8L, 25L), floor(n_g * 0.15))
     K_USE <- max(K_USE, 5L)
     
     i_idx  <- rep(seq_len(n_g), each = K_USE)
